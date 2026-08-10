@@ -4,7 +4,7 @@ on:
   schedule:
     # Every 15 min. ⚠ GitHub cron is best-effort and often runs 5–15 min late.
     # Match this to your timeframe: "*/15 * * * *" for 15m, "0 * * * *" for 1h, etc.
-    - cron: "*/15 * * * *"
+    - cron: "15 14 1 * *"
   workflow_dispatch: {}          # manual "Run workflow" button for testing
 
 concurrency:
